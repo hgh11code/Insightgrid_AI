@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+outputs/reports/*.md
+outputs/metrics/*.json
+outputs/chroma_mcp
+Project_description.txt
+venv
+Project Notes

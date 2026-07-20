@@ -1,0 +1,12 @@
+mcp
+crewai
+crewai-tools[mcp]
+crewai-tools
+python-dotenv
+openai
+ipykernel
+PyPDF2
+openai
+streamlit
+pandas
+plotly
